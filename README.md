@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ailyrr 👋
+# Hi, I'm Mitsuki 👋
 
 **Swiss/Japanese CS student @ ETH Zürich**  
 Building practical tools, web services, and language-learning experiments.
