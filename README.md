@@ -1,96 +1,150 @@
 <div align="center">
 
-# Hi, I'm Mitsuki 👋
+# 👋 Hey, I'm Cornell 'Ailyrr'
 
-**Swiss/Japanese CS student @ ETH Zürich**  
-Building practical tools, web services, and language-learning experiments.
+### Software Engineer • AI Enthusiast • Full Stack Developer
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ailyrr-181717?style=for-the-badge&logo=github)](https://github.com/Ailyrr)
-[![Website](https://img.shields.io/badge/website-coming_soon-f7df1e?style=for-the-badge)](#)
+Building software that combines modern web technologies, AI, automation and beautiful user experiences.
+
+<br>
+
+[![Website](https://img.shields.io/badge/Portfolio-mitsukidev.com-000?style=for-the-badge)](https://ailyrr.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)]([https://linkedin.com](https://www.linkedin.com/in/cornellbaumann/))
+[![X](https://img.shields.io/badge/X-5865F2?style=for-the-badge)](https://x.com/ailyrr)
 
 </div>
 
 ---
 
-## About me
+## About Me
 
-I'm **Mitsuki**, online as **Ailyrr** — a Swiss/Japanese computer science student at **ETH Zurich**.
-
-I like building things that sit somewhere between practical engineering and personal curiosity: web infrastructure, small tools, language-learning workflows, and the occasional idea that randomly appears right before bedtime.
-
-Currently, I’m especially interested in projects around language learning, OCR, Anki workflows, self-hosted services, and polished little apps that solve one real problem well.
-
----
-
-## Things I care about
-
-- 💻 **Computer science** — backend systems, infrastructure, web services, automation
-- 🇯🇵 **Japanese learning** — reconnecting with the Japanese side of my culture
-- 🧠 **Learning tools** — spaced repetition, vocabulary mining, better study workflows
-- 📸 **Photography & travel** — capturing places, details, and little moments
-- 🎮 **Games & tech** — because obviously
-- 🛠️ **Useful software** — tools that remove annoying friction from everyday life
-
----
-
-## Current project ideas
-
-### Grammera
-
-**Grammera** is a camera-first language-learning app concept.
-
-The idea:
-
-> Point your camera at real-world text, tap a word, and turn it into a clean study-card draft.
-
-The first version is planned around Japanese learning and Anki-style vocabulary mining, with room to support other languages later.
-
-Possible stack:
-
-- SwiftUI
-- Apple Vision OCR
-- FastAPI
-- Japanese tokenization/dictionary lookup
-- Anki/CSV export workflow
+```ts
+const cornell = {
+    location: "🇨🇭 Switzerland",
+    languages: ["TypeScript", "Rust", "Go", "Python"],
+    frontend: ["React", "TanStack", "Next.js"],
+    backend: ["Hono", "Node.js", "Effect", "PostgreSQL"],
+    interests: [
+        "Artificial Intelligence",
+        "Developer Tools",
+        "System Design",
+        "Robotics",
+        "Photography",
+        "Japan"
+    ],
+    currentlyBuilding: [
+        "AI-powered Finance Platform",
+        "Authentication Framework",
+        "Modular OBS Overlay System"
+    ]
+}
+```
 
 ---
 
-## How I like to build
+# Tech Stack
 
-I like software that is:
+### Languages
 
-- understandable
-- actually useful
-- pleasant to use
-- not over-engineered for imaginary future requirements
-- polished enough that I still like it a month later
+<p>
+<img src="https://skillicons.dev/icons?i=ts,js,rust,go,python,cpp" />
+</p>
 
-I'm still learning, experimenting, and figuring things out — but I enjoy turning small annoyances into tools, and tools into maybe-something-real projects.
+### Frontend
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" />
+</p>
 
-## Tech I use / want to use more
+### Backend
 
-<p align="left">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,bun,postgres,docker,redis" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,linux,cloudflare,figma,vscode" />
 </p>
 
 ---
 
-## Find me
+# Current Focus
 
-- GitHub: [@Ailyrr](https://github.com/Ailyrr)
-- Website: [MitsukiDev](https://mitsukidev.com)
+- 🤖 AI Agents
+- ⚡ Effect + Hono
+- 🦀 Rust
+- 🐳 Docker Infrastructure
+- ☁️ Self Hosting
+- 🎮 Esports Tooling
+- 📈 Financial Software
+
+---
+
+# Featured Projects
+
+### 🎮 Helvetica eSports
+
+Competitive gaming platform featuring tournaments, rankings, statistics and event management.
+
+---
+
+### 💰 Personal Finance Platform
+
+An all-in-one investment, budgeting and AI-powered finance dashboard.
+
+---
+
+### 🎥 OBS Overlay Framework
+
+A modular overlay framework built for streamers and esports broadcasts.
+
+---
+
+### 🔐 Authentication Framework
+
+Modern authentication built with Hono + Effect.
+
+---
+
+# GitHub Stats
+
+<p align="center">
+
+<img
+height="165"
+src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent"/>
+
+<img
+height="165"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent"/>
+
+</p>
+
+<p align="center">
+
+<img
+src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true"/>
+
+</p>
+
+---
+
+# Outside of Code
+
+When I'm not coding you'll probably find me
+
+- 📸 taking photos
+- 🇯🇵 learning Japanese
+- 🏔️ hiking in Switzerland
+- 🎮 playing games with friends
+- ☕ designing my next project
 
 ---
 
 <div align="center">
 
-Thanks for stopping by 🌸
+*"Build things that people love to use."*
 
 </div>
