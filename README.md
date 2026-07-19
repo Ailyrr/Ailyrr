@@ -8,7 +8,7 @@ Building software that combines modern web technologies, AI, automation and beau
 
 <br>
 
-[![Website](https://img.shields.io/badge/Portfolio-mitsukidev.com-000?style=for-the-badge)](https://ailyrr.dev)
+[![Website](https://img.shields.io/badge/Portfolio-ailyrr.dev-000?style=for-the-badge)](https://ailyrr.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)]([https://linkedin.com](https://www.linkedin.com/in/cornellbaumann/))
 [![X](https://img.shields.io/badge/X-5865F2?style=for-the-badge)](https://x.com/ailyrr)
 
