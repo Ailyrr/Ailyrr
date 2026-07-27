@@ -1,127 +1,14 @@
-<div align="center">
-
-# 👋 Hey, I'm Cornell 'Ailyrr'
-
-### Software Engineer • AI Enthusiast • Full Stack Developer
-
-Building software that combines modern web technologies, AI, automation and beautiful user experiences.
-
-<br>
-
-[![Website](https://img.shields.io/badge/Portfolio-ailyrr.dev-000?style=for-the-badge)](https://ailyrr.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)]([https://linkedin.com](https://www.linkedin.com/in/cornellbaumann/))
-[![X](https://img.shields.io/badge/X-5865F2?style=for-the-badge)](https://x.com/ailyrr)
-
-</div>
+- ETH Cs student
+- President & lead developper @ Helvetica eSport
+- Building Grammera, camera to anki flashcard app
 
 ---
+### Where to find me
+> [Portfolio Website | WIP](https://ailyrr.dev)
+> [Instagram](https://instagram.com/corne_ll)
+> [X](https://x.com/ailyrr)
+### Other interesting projects
 
-## About Me
-
-```ts
-const cornell = {
-    location: "🇨🇭 Switzerland",
-    languages: ["TypeScript", "Rust", "Go", "Python"],
-    frontend: ["React", "TanStack", "Next.js"],
-    backend: ["Hono", "Node.js", "Effect", "PostgreSQL"],
-    interests: [
-        "Artificial Intelligence",
-        "Developer Tools",
-        "System Design",
-        "Robotics",
-        "Photography",
-        "Japan"
-    ],
-    currentlyBuilding: [
-        "AI-powered Finance Platform",
-        "Authentication Framework",
-        "Modular OBS Overlay System"
-    ]
-}
-```
-
----
-
-# Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=ts,js,rust,go,python,cpp" />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,bun,postgres,docker,redis" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,linux,cloudflare,figma,vscode" />
-</p>
-
----
-
-# Current Focus
-
-- 🤖 AI Agents
-- ⚡ Effect + Hono
-- 🦀 Rust
-- 🐳 Docker Infrastructure
-- ☁️ Self Hosting
-- 🎮 Esports Tooling
-- 📈 Financial Software
-
----
-
-# Featured Projects
-
-### 🎮 Helvetica eSports
-
-Competitive gaming platform featuring tournaments, rankings, statistics and event management.
-
----
-
-### 💰 Personal Finance Platform
-
-An all-in-one investment, budgeting and AI-powered finance dashboard.
-
----
-
-### 🎥 OBS Overlay Framework
-
-A modular overlay framework built for streamers and esports broadcasts.
-
----
-
-### 🔐 Authentication Framework
-
-Modern authentication built with Hono + Effect.
-
----
-
-# Outside of Code
-
-When I'm not coding you'll probably find me
-
-- 📸 taking photos
-- 🇯🇵 learning Japanese
-- 🏔️ hiking in Switzerland
-- 🎮 playing games with friends
-- ☕ designing my next project
-
----
-
-<div align="center">
-
-*"Build things that people love to use."*
-
-</div>
+> [Helvetica eSport Homepage | WIP](http://helvetica.gg)
+> [Helvetica Discord Server, join the future of swiss esport]()
+> [Get Grammera App | WIP](https://grammera.app)
